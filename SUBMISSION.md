@@ -3,7 +3,7 @@
 Candidate Name: Aditya Singh
 Institution & Roll Identifier: VIT Bhopal University | 23BCE11141
 GitHub Repository Link: https://github.com/ADITYASINGH0175/Yubi-challenge
-Target Commit Hash: PENDING-COMMIT-SHA
+Target Commit Hash: 25dc5d8
 
 ## 1. Problem Definition
 
