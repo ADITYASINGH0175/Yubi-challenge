@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.egg-info/
+*.log
+benchmark.json
+VIT X Yubi Assignment  (1).pdf
